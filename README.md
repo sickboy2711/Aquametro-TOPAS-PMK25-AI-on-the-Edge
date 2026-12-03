@@ -6,6 +6,19 @@
 
 ![Druckteile und Druckorientierung](docs/images/drucklagen.png)
 
+<!-- TOPAS-lighting-test-2026-12-03 -->
+## Beleuchtung im Praxistest – Vorher/Nachher
+
+Erste Kameraaufnahme vom 03.12.2026 mit zwei gegenüberliegenden WS2812B-LEDs und indirekter Beleuchtung im Vergleich zur ursprünglichen Beleuchtung.
+
+![Vorher-Nachher-Vergleich der Beleuchtung](docs/images/lighting-comparison.png)
+
+- Gleichmässigere Ausleuchtung und deutlich weniger störende Reflexionen im Ablesebereich.
+- Rollenziffern, analoge Zeiger und rote Drehscheibe sind besser erkennbar.
+- Kleine Restreflexionen sind weiterhin sichtbar.
+
+Die Bilder zeigen unterschiedliche Kameraausrichtungen und sind kein standardisierter messtechnischer Vergleich. Die langfristige Zuverlässigkeit der automatischen Ablesung ist noch nicht bestätigt.
+
 ## 1. Hintergrund und Funktionsprinzip
 
 Die direkt neben dem Kameraobjektiv angeordnete Blitz-LED kann auf der transparenten Zählerabdeckung störende Reflexionen erzeugen. Bei einem TOPAS PMK 25 (Baujahr 2001) war zudem die Ausleuchtung der drei analogen Zeiger ungleichmässig. Die vorliegende Konstruktion soll diese Probleme durch zwei seitlich angeordnete, indirekte Lichtquellen reduzieren.
@@ -16,7 +29,7 @@ Das Grundgehäuse ist speziell auf den genannten TOPAS-Zähler abgestimmt. Ander
 
 ![Verlängerungsadapter mit LED-Schlitten, CAD-Ansicht](docs/images/adapter.png)
 
-> **Projektstatus:** Die LED- und Schlittenpassungen wurden mit gedruckten Lehren ermittelt. V11.9l ist der aktuelle Konstruktionsstand, noch keine vollständig praktisch abgenommene Version. Die neue rechteckige Blende, die Lichtdichtigkeit und die Erkennungsqualität des Gesamtaufbaus sind noch zu bestätigen.
+> **Projektstatus:** Die LED- und Schlittenpassungen wurden mit gedruckten Lehren ermittelt. V11.9l ist der aktuelle Konstruktionsstand, noch keine vollständig praktisch abgenommene Version. Ein erster Kameratest mit indirekter Beleuchtung zeigt eine optische Verbesserung. Die vollständige mechanische Abnahme, Lichtdichtigkeit und langfristige Erkennungsqualität bleiben zu bestätigen.
 
 ## 2. Druckdateien
 
@@ -130,7 +143,7 @@ Weiterführende Dokumentation: [External LED](https://jomjol.github.io/AI-on-the
 - Alle fünf im Paket enthaltenen STL-Netze wurden auf Geschlossenheit und zusammenhängende Geometrie geprüft.
 - Die früheren V10-Steckverbindungen bilden die mechanische Referenz. Die Passlehren bestätigen LED-Sitz und Schlittenführung unter den verwendeten Druckbedingungen.
 - Die Einschubprüfung der neuen Blende erfolgte rechnerisch ohne angelötete Leitungen. Praktische Passung der rechteckigen Blende, Druckqualität der Brücke und vollständiger Kabelbaum bleiben offen.
-- Die indirekte Beleuchtung ist ein konstruktiver Lösungsansatz; eine verbesserte Erkennungsrate oder Spiegelungsfreiheit ist noch nicht praktisch nachgewiesen.
+- Der erste Kameratest zeigt eine gleichmässigere Ausleuchtung und weniger störende Reflexionen. Eine verbesserte automatische Erkennungsrate und vollständige Spiegelungsfreiheit sind noch nicht nachgewiesen.
 - Andere Zähler, ESP32-CAM-Varianten und Druckprofile sind nicht validiert. Der Aufbau ist kein geeichtes Messgerät und ersetzt nicht die Ablesung des offiziellen Zählers.
 
 ## 8. Quellen, Lizenz und CAD
