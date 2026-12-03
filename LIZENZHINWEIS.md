@@ -1,5 +1,7 @@
 # Lizenzhinweise / Licensing
 
+[English](LICENSE.md) | **Deutsch**
+
 Dieses Repository enthält Beiträge mit unterschiedlichen Lizenzen. Die nachstehende Aufteilung ist massgebend; es gilt keine einheitliche Lizenz für alle Dateien.
 
 ## Eigene Projektbeiträge – CC BY-NC 4.0
